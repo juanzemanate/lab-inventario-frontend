@@ -1,0 +1,67 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; color: #333; }
+
+.barra-navegacion { display:flex; align-items:center; justify-content:space-between; background:#1e3a5f; padding:0 2rem; height:60px; }
+.marca-nav span { color:#fff; font-size:1.2rem; font-weight:700; }
+.enlaces-nav { display:flex; list-style:none; gap:1rem; }
+.enlaces-nav a { color:#adc8e6; text-decoration:none; padding:.5rem 1rem; border-radius:6px; transition:.2s; }
+.enlaces-nav a.activo, .enlaces-nav a:hover { background:#2d5a8e; color:#fff; }
+.usuario-nav { display:flex; align-items:center; gap:1rem; color:#adc8e6; }
+
+.contenedor { max-width:1200px; margin:2rem auto; padding:0 1rem; display:flex; flex-direction:column; gap:1.5rem; }
+.tarjeta { background:#fff; border-radius:10px; padding:1.5rem; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.tarjeta h3 { margin-bottom:1.2rem; color:#1e3a5f; font-size:1.1rem; }
+
+.fila-formulario { display:grid; gap:1rem; }
+.columnas-3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.grupo-campo { display:flex; flex-direction:column; gap:.4rem; }
+.grupo-campo label { font-size:.85rem; font-weight:600; color:#555; }
+.grupo-campo input, .grupo-campo select, .grupo-campo textarea {
+    padding:.55rem .8rem; border:1.5px solid #ddd; border-radius:6px;
+    font-size:.95rem; transition:.2s; background:#fff; color:#333;
+}
+.grupo-campo input:focus, .grupo-campo select:focus { border-color:#2d5a8e; outline:none; }
+
+.grupo-botones { display:flex; gap:.8rem; margin-top:1rem; }
+.boton { padding:.55rem 1.2rem; border:none; border-radius:6px; cursor:pointer; font-size:.9rem; font-weight:600; transition:.2s; text-decoration:none; display:inline-flex; align-items:center; gap:.4rem; }
+.boton-primario { background:#1e3a5f; color:#fff; }
+.boton-primario:hover { background:#2d5a8e; }
+.boton-secundario { background:#e2e8f0; color:#333; }
+.boton-peligro { background:#dc3545; color:#fff; }
+.boton-advertencia { background:#f59e0b; color:#fff; }
+.boton-pequeno { padding:.35rem .7rem; font-size:.8rem; }
+.boton-bloque { width:100%; justify-content:center; padding:.75rem; font-size:1rem; }
+
+.envoltura-tabla { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+thead th { background:#1e3a5f; color:#fff; padding:.75rem 1rem; text-align:left; font-size:.85rem; }
+tbody tr:hover { background:#f8fafc; }
+tbody td { padding:.7rem 1rem; border-bottom:1px solid #eee; font-size:.9rem; }
+.texto-resaltado { font-weight:600; color:#1e3a5f; }
+.texto-opaco { color:#888; }
+.acciones { display:flex; gap:.4rem; }
+
+.badge { padding:.3rem .7rem; border-radius:20px; font-size:.78rem; font-weight:600; }
+.badge-disponible { background:#d1fae5; color:#065f46; }
+.badge-prestado { background:#fef3c7; color:#92400e; }
+.badge-mantenimiento { background:#fee2e2; color:#991b1b; }
+.badge-pendiente { background:#fef3c7; color:#92400e; }
+.badge-aprobada { background:#d1fae5; color:#065f46; }
+.badge-rechazada { background:#fee2e2; color:#991b1b; }
+.badge-activo { background:#dbeafe; color:#1e40af; }
+.badge-devuelto { background:#d1fae5; color:#065f46; }
+.badge-vencido { background:#fee2e2; color:#991b1b; }
+
+.login-container { min-height:100vh; display:flex; align-items:center; justify-content:center; background:#f0f2f5; }
+.login-card {
+    background:#fff; padding:2.5rem; border-radius:12px;
+    box-shadow:0 4px 20px rgba(0,0,0,.1); width:100%; max-width:420px;
+}
+.login-card h1 { text-align:center; margin-bottom:2rem; color:#1e3a5f; font-size:1.8rem; }
+.login-card .grupo-campo { margin-bottom:1rem; }
+.login-card a { color:#2d5a8e; }
+
+.buscador { width:100%; padding:.6rem 1rem; border:1.5px solid #ddd; border-radius:6px; margin-bottom:1rem; font-size:.95rem; background:#fff; color:#333; }
+.mensaje { padding:.8rem 1rem; background:#dbeafe; color:#1e40af; border-radius:6px; margin-bottom:1rem; }
+.error { color:#dc3545; font-size:.9rem; margin:.5rem 0; }
+.loading { display:flex; align-items:center; justify-content:center; height:100vh; font-size:1.2rem; color:#1e3a5f; }
